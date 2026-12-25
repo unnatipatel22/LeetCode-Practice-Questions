@@ -29,6 +29,7 @@
 ## Breadth-First Search
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/unnatipatel22/LeetCode-Practice-Questions/tree/master/0672-bulb-switcher-ii) |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/unnatipatel22/LeetCode-Practice-Questions/tree/master/2492-minimum-score-of-a-path-between-two-cities) |
 | [2812-find-the-safest-path-in-a-grid](https://github.com/unnatipatel22/LeetCode-Practice-Questions/tree/master/2812-find-the-safest-path-in-a-grid) |
 | [3286-find-a-safe-walk-through-a-grid](https://github.com/unnatipatel22/LeetCode-Practice-Questions/tree/master/3286-find-a-safe-walk-through-a-grid) |
@@ -81,9 +82,11 @@
 |  |
 | ------- |
 | [0190-reverse-bits](https://github.com/unnatipatel22/LeetCode-Practice-Questions/tree/master/0190-reverse-bits) |
+| [0672-bulb-switcher-ii](https://github.com/unnatipatel22/LeetCode-Practice-Questions/tree/master/0672-bulb-switcher-ii) |
 ## Depth-First Search
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/unnatipatel22/LeetCode-Practice-Questions/tree/master/0672-bulb-switcher-ii) |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/unnatipatel22/LeetCode-Practice-Questions/tree/master/2492-minimum-score-of-a-path-between-two-cities) |
 ## Sorting
 |  |
@@ -100,6 +103,7 @@
 | ------- |
 | [0486-predict-the-winner](https://github.com/unnatipatel22/LeetCode-Practice-Questions/tree/master/0486-predict-the-winner) |
 | [0628-maximum-product-of-three-numbers](https://github.com/unnatipatel22/LeetCode-Practice-Questions/tree/master/0628-maximum-product-of-three-numbers) |
+| [0672-bulb-switcher-ii](https://github.com/unnatipatel22/LeetCode-Practice-Questions/tree/master/0672-bulb-switcher-ii) |
 | [0836-rectangle-overlap](https://github.com/unnatipatel22/LeetCode-Practice-Questions/tree/master/0836-rectangle-overlap) |
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/unnatipatel22/LeetCode-Practice-Questions/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/unnatipatel22/LeetCode-Practice-Questions/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
